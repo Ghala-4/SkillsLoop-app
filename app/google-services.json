@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626220285253",
+    "project_id": "skillsloop-7ff8a",
+    "storage_bucket": "skillsloop-7ff8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626220285253:android:9f5c490a8338ef271ed22c",
+        "android_client_info": {
+          "package_name": "com.example.skillsloop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZAA0EUTP_zEkyWR5-uM1xu1yL-Xa63ZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
